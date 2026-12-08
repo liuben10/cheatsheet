@@ -1,0 +1,28 @@
+What properties and constraints are guaranteed by the problem?
+
+
+What is the simplest correct approach, ignoring efficiency?
+
+
+What state variables does this approach require?
+
+
+What are the valid operations and state transitions?
+
+
+What properties remain true across these transitions?
+
+
+What computations can I eliminate using these properties?
+
+
+Which state variables are redundant or unnecessarily retained?
+
+
+How should I refine my approach based on these discoveries?
+
+
+What are the resulting time and space complexities?
+
+
+Why is the final algorithm correct, and why does it terminate?
